@@ -1,2 +1,4 @@
-# tennis-talent-intelligence
-ATP Top 20 Predictor_ End-to-End MLOPs Project
+# Tennis Talent Intelligence
+
+Predict whether an ATP player will reach the Top 20,
+based on his career history at age 23.
